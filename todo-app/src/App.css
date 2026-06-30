@@ -1,0 +1,121 @@
+.App {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f4f7fb;
+  color: #252a31;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.App-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #111827;
+}
+
+.Todo-main {
+  max-width: 640px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+  padding: 1.75rem;
+}
+
+.Todo-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.Todo-input {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d2d6dc;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.Todo-addButton {
+  padding: 0.85rem 1.25rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.Todo-addButton:hover {
+  background: #1d4ed8;
+}
+
+.Todo-listSection {
+  margin-top: 1rem;
+}
+
+.Todo-empty {
+  color: #4b5563;
+  margin: 0;
+  padding: 1.25rem 0;
+  text-align: center;
+}
+
+.Todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.Todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.Todo-itemLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  cursor: pointer;
+}
+
+.Todo-text {
+  font-size: 1rem;
+  color: #111827;
+}
+
+.Todo-text.completed {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.Todo-deleteButton {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: white;
+  color: #111827;
+  cursor: pointer;
+}
+
+.Todo-deleteButton:hover {
+  background: #f3f4f6;
+}
+
+input[type='checkbox'] {
+  width: 1rem;
+  height: 1rem;
+}
